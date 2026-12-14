@@ -3,10 +3,10 @@ class Solution:
         freq={}
         for num in arr:
             freq[num]=freq.get(num,0)+1
-            values=freq.values()
+        values=freq.values()
 
-            if len(values)==len(set(values)):
-                return True 
-            else:
-                return False
+        if len(values)==len(set(values)):
+            return True 
+        else:
+            return False
         
