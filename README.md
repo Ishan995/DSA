@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/Ishan995/DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Ishan995/DSA/tree/master/0217-contains-duplicate) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Ishan995/DSA/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/Ishan995/DSA/tree/master/0268-missing-number) |
 | [0275-h-index-ii](https://github.com/Ishan995/DSA/tree/master/0275-h-index-ii) |
 | [0283-move-zeroes](https://github.com/Ishan995/DSA/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Ishan995/DSA/tree/master/0287-find-the-duplicate-number) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/Ishan995/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/Ishan995/DSA/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/Ishan995/DSA/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/Ishan995/DSA/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Ishan995/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/Ishan995/DSA/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Ishan995/DSA/tree/master/0387-first-unique-character-in-a-string) |
@@ -175,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Ishan995/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Ishan995/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Ishan995/DSA/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/Ishan995/DSA/tree/master/0268-missing-number) |
 | [0275-h-index-ii](https://github.com/Ishan995/DSA/tree/master/0275-h-index-ii) |
 | [0287-find-the-duplicate-number](https://github.com/Ishan995/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/Ishan995/DSA/tree/master/0300-longest-increasing-subsequence) |
@@ -205,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/Ishan995/DSA/tree/master/0075-sort-colors) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Ishan995/DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Ishan995/DSA/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/Ishan995/DSA/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Ishan995/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Ishan995/DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0455-assign-cookies](https://github.com/Ishan995/DSA/tree/master/0455-assign-cookies) |
@@ -294,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/Ishan995/DSA/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/Ishan995/DSA/tree/master/0191-number-of-1-bits) |
+| [0268-missing-number](https://github.com/Ishan995/DSA/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Ishan995/DSA/tree/master/0287-find-the-duplicate-number) |
 ## Pigeonhole Principle
 |  |
@@ -305,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/Ishan995/DSA/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Ishan995/DSA/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/Ishan995/DSA/tree/master/0202-happy-number) |
+| [0268-missing-number](https://github.com/Ishan995/DSA/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/Ishan995/DSA/tree/master/0509-fibonacci-number) |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/Ishan995/DSA/tree/master/0668-kth-smallest-number-in-multiplication-table) |
 | [0973-k-closest-points-to-origin](https://github.com/Ishan995/DSA/tree/master/0973-k-closest-points-to-origin) |
