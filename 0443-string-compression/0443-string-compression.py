@@ -3,25 +3,21 @@ class Solution:
         n = len(chars)
         l = 0
         r = 0
-        count = 0
 
         while r < n:
-            count += 1
+            char = chars[r]
+            count = 0
 
-            if r + 1 < n and chars[r] == chars[r + 1]:
+            while r < n and chars[r] == char:
+                count += 1
                 r += 1
 
-            else:
-                chars[l] = chars[r]
-                l += 1
+            chars[l] = char
+            l += 1
 
-                if count > 1:
-                    for digit in str(count):
-                        chars[l] = digit
-                        l += 1
-
-                count = 0
-                r += 1
+            if count > 1:
+                for digit in str(count):
+                    chars[l] = digit
+                    l += 1
 
         return l
-
