@@ -1,20 +1,25 @@
 class Solution:
     def compress(self, chars: list[str]) -> int:
-        l=0
-        count=1
+        n = len(chars)
+        l = 0
+        r = 0
 
-        for r in range(len(chars)):
-            if r+1<len(chars) and chars[r]==chars[r+1]:
-                count+=1
-            else:
-                chars[l]=chars[r]
-                l+=1
-                
-                if count>1:
-                    for digit in str(count):
-                        chars[l]=digit
-                        l+=1
-                count=1
+        while r < n:
+            char = chars[r]
+            count = 0
+
+            while r < n and chars[r] == char:
+                count += 1
+                r += 1
+
+            chars[l] = char
+            l += 1
+
+            if count > 1:
+                for digit in str(count):
+                    chars[l] = digit
+                    l += 1
+
         return l
 
 
